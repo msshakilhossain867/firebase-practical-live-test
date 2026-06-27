@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1088547584689",
+    "project_id": "studentlivetest",
+    "storage_bucket": "studentlivetest.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1088547584689:android:25c9b124e6899759124090",
+        "android_client_info": {
+          "package_name": "com.example.student_firebase_test"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCOGzETEeJGRI3DsvZEWfIb3TsV7eMd1Mc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
